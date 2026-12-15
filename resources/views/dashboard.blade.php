@@ -377,28 +377,6 @@
                             before timer hits zero.</p>
                     </div>
 
-                    <!-- Live Dynamic Countdown Timer -->
-                    <div class="flex items-center space-x-3 text-center">
-                        <div
-                            class="bg-black/40 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-2.5 min-w-[64px]">
-                            <span class="text-2xl font-black text-rose-300" x-text="formatTime(timer.hours)">08</span>
-                            <span class="block text-[10px] uppercase font-bold text-slate-400 mt-0.5">Hours</span>
-                        </div>
-                        <span class="text-2xl font-bold text-rose-400">:</span>
-                        <div
-                            class="bg-black/40 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-2.5 min-w-[64px]">
-                            <span class="text-2xl font-black text-rose-300"
-                                x-text="formatTime(timer.minutes)">42</span>
-                            <span class="block text-[10px] uppercase font-bold text-slate-400 mt-0.5">Mins</span>
-                        </div>
-                        <span class="text-2xl font-bold text-rose-400">:</span>
-                        <div
-                            class="bg-black/40 backdrop-blur-md border border-white/10 rounded-2xl px-3.5 py-2.5 min-w-[64px]">
-                            <span class="text-2xl font-black text-rose-300"
-                                x-text="formatTime(timer.seconds)">15</span>
-                            <span class="block text-[10px] uppercase font-bold text-slate-400 mt-0.5">Secs</span>
-                        </div>
-                    </div>
                 </div>
 
                 <!-- 3 Exclusive Flash Sale Product Cards -->
