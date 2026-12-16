@@ -1293,10 +1293,6 @@
                                     <div class="flex text-amber-400 text-sm">
                                         <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
                                     </div>
-                                    <span class="text-xs font-bold text-slate-700 dark:text-slate-300"
-                                        x-text="activeProduct.rating"></span>
-                                    <span class="text-xs text-slate-400"
-                                        x-text="'(' + activeProduct.reviewsCount + ' verified reviews)'"></span>
                                 </div>
 
                                 <!-- Price -->
