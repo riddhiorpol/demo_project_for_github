@@ -176,7 +176,7 @@
                                     x-text="slide.description"></p>
 
                                 <div class="flex items-center gap-3 sm:gap-4 flex-wrap">
-                                    {{-- <button @click="scrollToCatalog(); selectedCategory = slide.category"
+                                    <button @click="scrollToCatalog(); selectedCategory = slide.category"
                                         class="px-6 py-3 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white text-sm font-bold shadow-lg shadow-indigo-600/40 hover:shadow-indigo-500/50 hover:translate-y-[-2px] transition-all flex items-center gap-2 group">
                                         <span>Shop Collection</span>
                                         <svg class="w-4 h-4 group-hover:translate-x-1 transition-transform"
@@ -184,7 +184,7 @@
                                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                 d="M14 5l7 7m0 0l-7 7m7-7H3" />
                                         </svg>
-                                    </button> --}}
+                                    </button>
                                     <button @click="quickView(products[slide.featuredProductId])"
                                         class="px-5 py-3 rounded-xl bg-white/10 hover:bg-white/20 backdrop-blur-md text-white text-sm font-semibold border border-white/20 transition-all hover:translate-y-[-2px]">
                                         Quick Preview
