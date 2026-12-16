@@ -298,7 +298,7 @@
                     </div>
                     <div>
                         <h4 class="text-sm font-bold">Fast & Free Shipping</h4>
-                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">On all orders over $75</p>
+                        {{-- <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">On all orders over $75</p> --}}
                     </div>
                 </div>
 
@@ -313,7 +313,7 @@
                     </div>
                     <div>
                         <h4 class="text-sm font-bold">Buyer Protection</h4>
-                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">100% Genuine Guaranteed</p>
+                        {{-- <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">100% Genuine Guaranteed</p> --}}
                     </div>
                 </div>
 
@@ -328,7 +328,7 @@
                     </div>
                     <div>
                         <h4 class="text-sm font-bold">30 Days Returns</h4>
-                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Hassle-free money back</p>
+                        {{-- <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Hassle-free money back</p> --}}
                     </div>
                 </div>
 
@@ -343,7 +343,7 @@
                     </div>
                     <div>
                         <h4 class="text-sm font-bold">24/7 Dedicated Support</h4>
-                        <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Direct agent live chat</p>
+                        {{-- <p class="text-xs text-slate-500 dark:text-slate-400 mt-0.5">Direct agent live chat</p> --}}
                     </div>
                 </div>
 
