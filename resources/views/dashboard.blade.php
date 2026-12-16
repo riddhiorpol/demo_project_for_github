@@ -713,7 +713,7 @@
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Real
                     Customers, Real Experiences</span>
-                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1">Loved by over 120,000+
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1">Loved by over
                     Shoppers</h2>
                 <div class="flex items-center justify-center gap-1 text-amber-400 mt-2 text-lg">
                     <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
