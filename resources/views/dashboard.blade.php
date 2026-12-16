@@ -743,8 +743,6 @@
                         </p>
                     </div>
                     <div class="flex items-center space-x-3 mt-6 pt-4 border-t border-slate-100 dark:border-slate-800">
-                        <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=100&auto=format&fit=crop&q=80"
-                            alt="Sarah J." class="w-10 h-10 rounded-full object-cover">
                         <div>
                             <h5 class="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1">
                                 <span>Sarah Jenkins</span>
@@ -767,8 +765,6 @@
                         </p>
                     </div>
                     <div class="flex items-center space-x-3 mt-6 pt-4 border-t border-slate-100 dark:border-slate-800">
-                        <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&auto=format&fit=crop&q=80"
-                            alt="Marcus T." class="w-10 h-10 rounded-full object-cover">
                         <div>
                             <h5 class="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1">
                                 <span>Marcus Thorne</span>
@@ -791,8 +787,6 @@
                         </p>
                     </div>
                     <div class="flex items-center space-x-3 mt-6 pt-4 border-t border-slate-100 dark:border-slate-800">
-                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&auto=format&fit=crop&q=80"
-                            alt="Elena R." class="w-10 h-10 rounded-full object-cover">
                         <div>
                             <h5 class="text-xs font-bold text-slate-900 dark:text-white flex items-center gap-1">
                                 <span>Elena Rodriguez</span>
