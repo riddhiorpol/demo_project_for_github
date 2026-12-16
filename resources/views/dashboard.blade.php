@@ -355,7 +355,7 @@
                         <div class="flex items-center space-x-2">
                             <span
                                 class="px-2.5 py-1 rounded-md bg-rose-500 text-white text-xs font-black uppercase tracking-wider animate-pulse flex items-center gap-1">
-                                <span>🔥</span> FLASH DEALS
+                                <span>🔥</span> FLASH DEALS for children
                             </span>
                             <span class="text-xs text-rose-200">Deals refresh daily</span>
                         </div>
