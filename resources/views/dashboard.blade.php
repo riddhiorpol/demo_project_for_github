@@ -689,22 +689,6 @@
                     </div>
                 </div>
 
-                <div class="relative z-20 hidden lg:block">
-                    <div
-                        class="w-72 p-6 rounded-3xl bg-white/10 backdrop-blur-xl border border-white/20 shadow-2xl text-center">
-                        <div
-                            class="w-16 h-16 rounded-full bg-indigo-600 text-white mx-auto flex items-center justify-center text-2xl shadow-lg mb-3">
-                            🎧
-                        </div>
-                        <h4 class="font-black text-lg">Special Launch Pack</h4>
-                        <p class="text-xs text-slate-300 mt-1">Includes hard shell traveling case & magnetic
-                            gold-plated braided audio cable.</p>
-                        <div class="mt-4 pt-4 border-t border-white/15 flex items-center justify-between text-xs">
-                            <span class="text-emerald-400 font-bold">In Stock & Ready</span>
-                            <span class="text-slate-300">Ships in 24h</span>
-                        </div>
-                    </div>
-                </div>
             </div>
         </section>
 
