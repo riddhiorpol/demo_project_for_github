@@ -717,7 +717,7 @@
                     Shoppers</h2>
                 <div class="flex items-center justify-center gap-1 text-amber-400 mt-2 text-lg">
                     <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                    <span class="text-xs font-bold text-slate-700 dark:text-slate-300 ml-1">4.9 / 5.0 Average
+                    <span class="text-xs font-bold text-slate-700 dark:text-slate-300 ml-1">
                         Rating</span>
                 </div>
             </div>
