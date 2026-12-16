@@ -692,8 +692,8 @@
         <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Real
-                    Customers, Real Experiences</span>
-                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1">Loved by over
+                    you, Real Experiences</span>
+                <h2 class="text-2xl sm:text-3xl font-black text-slate-900 dark:text-white mt-1">Loved by over 120,000+
                     Shoppers</h2>
                 <div class="flex items-center justify-center gap-1 text-amber-400 mt-2 text-lg">
                     <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
