@@ -352,13 +352,6 @@
                 <div
                     class="relative z-10 flex flex-col md:flex-row md:items-center justify-between gap-6 mb-6 pb-6 border-b border-white/10">
                     <div>
-                        <div class="flex items-center space-x-2">
-                            <span
-                                class="px-2.5 py-1 rounded-md bg-rose-500 text-white text-xs font-black uppercase tracking-wider animate-pulse flex items-center gap-1">
-                                <span>🔥</span> FLASH DEALS
-                            </span>
-                            <span class="text-xs text-rose-200">Deals refresh daily</span>
-                        </div>
                         <h2 class="text-2xl sm:text-3xl font-black mt-2">Hurry Up! Offer Ends Soon</h2>
                         <p class="text-xs sm:text-sm text-slate-300 mt-1">Grab premium gear at up to 50% discount
                             before timer hits zero.</p>
