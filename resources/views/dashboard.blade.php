@@ -682,10 +682,6 @@
                             class="px-6 py-3.5 rounded-xl bg-white text-slate-950 hover:bg-slate-100 font-extrabold text-sm shadow-xl transition-all hover:scale-105">
                             Experience Price ($249.00)
                         </button>
-                        <button @click="addToCart(products[0])"
-                            class="px-5 py-3.5 rounded-xl bg-indigo-600/80 hover:bg-indigo-600 backdrop-blur-md text-white font-bold text-sm border border-indigo-400/30 transition-all">
-                            Instant Add to Cart button
-                        </button>
                     </div>
                 </div>
 
