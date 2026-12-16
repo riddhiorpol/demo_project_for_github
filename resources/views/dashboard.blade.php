@@ -125,19 +125,6 @@
 
                 </div>
 
-                <!-- Category Horizontal Quick Pills -->
-                <nav
-                    class="flex items-center space-x-2 overflow-x-auto py-2.5 mt-2 border-t border-slate-100 dark:border-slate-800 text-xs no-scrollbar">
-                    <template x-for="cat in categoryList" :key="cat.id">
-                        <button @click="selectedCategory = cat.id"
-                            :class="selectedCategory === cat.id ? 'bg-indigo-600 text-white font-bold shadow-sm' :
-                                'bg-slate-100 hover:bg-slate-200 dark:bg-slate-800 dark:hover:bg-slate-700 text-slate-700 dark:text-slate-300 font-medium'"
-                            class="px-3.5 py-1.5 rounded-full whitespace-nowrap transition-all duration-150 flex items-center space-x-1.5">
-                            <span x-text="cat.icon"></span>
-                            <span x-text="cat.name"></span>
-                        </button>
-                    </template>
-                </nav>
 
             </div>
         </header>
