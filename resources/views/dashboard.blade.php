@@ -526,11 +526,6 @@
 
                             <!-- Badges -->
                             <div class="absolute top-3 left-3 z-10 flex flex-col gap-1.5">
-                                <template x-if="product.badge">
-                                    <span :class="product.badgeColor || 'bg-indigo-600'"
-                                        class="px-2.5 py-1 rounded-lg text-white font-extrabold text-[10px] uppercase tracking-wider shadow-sm"
-                                        x-text="product.badge"></span>
-                                </template>
                                 <template x-if="product.originalPrice > product.price">
                                     <span
                                         class="px-2 py-0.5 rounded-lg bg-rose-600 text-white font-black text-[10px] shadow-sm">
