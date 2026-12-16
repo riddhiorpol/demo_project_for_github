@@ -684,7 +684,7 @@
                         </button>
                         <button @click="addToCart(products[0])"
                             class="px-5 py-3.5 rounded-xl bg-indigo-600/80 hover:bg-indigo-600 backdrop-blur-md text-white font-bold text-sm border border-indigo-400/30 transition-all">
-                            Instant Add to Cart
+                            Add to Cart
                         </button>
                     </div>
                 </div>
