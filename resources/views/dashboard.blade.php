@@ -693,9 +693,6 @@
             <div class="text-center max-w-2xl mx-auto mb-10">
                 <span class="text-xs font-bold uppercase tracking-wider text-indigo-600 dark:text-indigo-400">Real
                     you, Real Experiences</span>
-                <div class="flex items-center justify-center gap-1 text-amber-400 mt-2 text-lg">
-                    <span>★</span><span>★</span><span>★</span><span>★</span><span>★</span>
-                </div>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
