@@ -617,17 +617,7 @@
                                             x-text="'$' + product.originalPrice.toFixed(2)"></span>
                                     </template>
                                 </div>
-
-                                <button @click="addToCart(product)"
-                                    class="p-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-indigo-600 hover:text-white text-slate-800 dark:text-slate-200 transition-colors duration-200 flex items-center justify-center shadow-xs"
-                                    title="Add to Shopping Cart">
-                                    <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                            d="M12 4v16m8-8H4" />
-                                    </svg>
-                                </button>
                             </div>
-
                         </div>
 
                     </div>
