@@ -914,7 +914,7 @@
                         class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-xs font-extrabold uppercase tracking-wider inline-block mb-3">
                         VIP Member Perks
                     </span>
-                    <h2 class="text-2xl sm:text-4xl font-black">Unlock 15% Off Your Next Order</h2>
+                    <h2 class="text-2xl sm:text-4xl font-black">Unlock 20% Off Your Next Order</h2>
                     <p class="text-xs sm:text-sm text-slate-200 mt-2">
                         Subscribe to get exclusive secret drop notifications, private member flash sales, and trend
                         alerts directly to your inbox.
