@@ -48,7 +48,7 @@
                             </div>
 
                             <input type="text" x-model="searchQuery"
-                                placeholder="Search products, brands, categories (e.g. 'headphones', 'watch', 'sneakers')..."
+                                placeholder="Search (e.g. 'headphones', 'watch', 'sneakers')..."
                                 class="w-full pl-10 pr-24 py-2.5 bg-slate-100 dark:bg-slate-800 text-slate-900 dark:text-slate-100 placeholder-slate-400 dark:placeholder-slate-500 rounded-xl text-sm border-none focus:ring-2 focus:ring-indigo-500 transition-all" />
 
                             <!-- Clear Search Button -->
