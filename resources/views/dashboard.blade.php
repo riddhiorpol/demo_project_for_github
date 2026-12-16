@@ -905,6 +905,39 @@
             </div>
         </section>
 
+        <!-- ================= VIP NEWSLETTER SIGNUP ================= -->
+        <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+            <div
+                class="bg-gradient-to-r from-indigo-900 via-indigo-800 to-purple-900 rounded-3xl p-8 sm:p-12 text-white relative overflow-hidden shadow-xl">
+                <div class="relative z-10 max-w-2xl mx-auto text-center">
+                    <span
+                        class="px-3 py-1 rounded-full bg-white/20 backdrop-blur-md text-white text-xs font-extrabold uppercase tracking-wider inline-block mb-3">
+                        VIP Member Perks
+                    </span>
+                    <h2 class="text-2xl sm:text-4xl font-black">Unlock 15% Off Your Next Order</h2>
+                    <p class="text-xs sm:text-sm text-slate-200 mt-2">
+                        Subscribe to get exclusive secret drop notifications, private member flash sales, and trend
+                        alerts directly to your inbox.
+                    </p>
+
+                    <!-- Subscription Form -->
+                    <form @submit.prevent="submitNewsletter()"
+                        class="mt-6 flex flex-col sm:flex-row gap-3 max-w-md mx-auto">
+                        <input type="email" x-model="newsletterEmail" placeholder="Enter your email address..."
+                            required
+                            class="flex-1 px-4 py-3 rounded-xl bg-white/10 backdrop-blur-md text-white placeholder-slate-300 border border-white/20 text-xs sm:text-sm focus:outline-none focus:ring-2 focus:ring-white" />
+                        <button type="submit"
+                            class="px-6 py-3 rounded-xl bg-white text-indigo-950 hover:bg-slate-100 font-extrabold text-xs sm:text-sm transition-all shadow-md shrink-0">
+                            Subscribe Now
+                        </button>
+                    </form>
+
+                    <p class="text-[11px] text-slate-300/80 mt-3">We respect your privacy. No spam ever, unsubscribe
+                        anytime.</p>
+                </div>
+            </div>
+        </section>
+
         <!-- ================= STORE FOOTER ================= -->
         <footer
             class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-12 pb-6 border-t border-slate-200 dark:border-slate-800 text-slate-500 dark:text-slate-400 text-xs">
