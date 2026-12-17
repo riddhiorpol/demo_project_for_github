@@ -11,7 +11,6 @@
                     <span class="text-indigo-600 dark:text-indigo-400">Vendors</span>
                 </div>
                 <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">Vendor Directory & Approvals</h1>
-                <p class="text-xs text-slate-400 mt-0.5">Review seller KYC submissions, manage store statuses, and inspect seller compliance.</p>
             </div>
             <span class="px-3.5 py-2 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 text-xs font-bold flex items-center gap-2">
                 <span class="w-2 h-2 rounded-full bg-amber-500 animate-pulse"></span>
