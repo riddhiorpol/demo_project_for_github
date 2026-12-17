@@ -37,6 +37,20 @@
                             Edit Profile
                         </button>
                     </div>
+                    <div class="grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-slate-100 dark:border-slate-800">
+                        <div class="text-center">
+                            <span class="text-xl font-black text-slate-900 dark:text-white">4800</span>
+                            <p class="text-[11px] text-slate-400 mt-0.5 font-semibold">Vendors Managed</p>
+                        </div>
+                        <div class="text-center">
+                            <span class="text-xl font-black text-slate-900 dark:text-white">1,24800</span>
+                            <p class="text-[11px] text-slate-400 mt-0.5 font-semibold">Products Approved</p>
+                        </div>
+                        <div class="text-center">
+                            <span class="text-xl font-black text-slate-900 dark:text-white">28400</span>
+                            <p class="text-[11px] text-slate-400 mt-0.5 font-semibold">Actions Logged</p>
+                        </div>
+                    </div>
                 </div>
             </div>
         </div>
