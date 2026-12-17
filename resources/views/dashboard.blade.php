@@ -1456,7 +1456,7 @@
                     </div>
 
                     <!-- Vendor Form matching migrations: business_name, business_type, address, phone, description -->
-                    <form action="{{ route('vendor.store') }}" method="POST" class="space-y-4">
+                    <form action="{{ route('dashboard') }}" method="POST" class="space-y-4">
                         @csrf
 
                         <!-- 1. Business Name -->
