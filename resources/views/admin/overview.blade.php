@@ -144,7 +144,6 @@
         <div class="flex items-center justify-between mb-6">
             <div>
                 <h3 class="text-base font-black text-slate-900 dark:text-white">Recent Vendor Influx & Actions</h3>
-                <p class="text-xs text-slate-400 mt-0.5">Stores awaiting administrative approval</p>
             </div>
             <a href="{{ route('admin.vendors') }}" class="text-xs font-bold text-indigo-600 dark:text-indigo-400 hover:underline">View Full Directory →</a>
         </div>
