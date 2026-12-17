@@ -117,7 +117,7 @@
             <div>
                 <h3 class="text-base font-black text-slate-900 dark:text-white">Vendor Distribution</h3>
                 <div class="mt-6 space-y-4">
-                    @foreach([['Retailers','42%','20 stores','indigo'],['Manufacturers','28%','14 stores','purple'],['Wholesalers','18%','9 stores','amber'],['Artisans & Importers','12%','5 stores','emerald']] as [$name, $pct, $count, $color])
+                    @foreach([['Manufacturers','28%','14 stores','purple'],['Wholesalers','18%','9 stores','amber'],['Artisans & Importers','12%','5 stores','emerald']] as [$name, $pct, $count, $color])
                     <div>
                         <div class="flex justify-between text-xs font-bold mb-1.5">
                             <span class="text-slate-700 dark:text-slate-300">{{ $name }}</span>
