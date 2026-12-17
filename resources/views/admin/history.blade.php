@@ -10,7 +10,6 @@
                 <span class="text-indigo-600 dark:text-indigo-400">History</span>
             </div>
             <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">History & Audit Logs</h1>
-            <p class="text-xs text-slate-400 mt-0.5">Full chronological trail of administrative actions, system events, and security changes.</p>
         </div>
 
         {{-- Filter Bar --}}
