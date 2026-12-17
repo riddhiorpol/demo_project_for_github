@@ -20,10 +20,6 @@
                 @foreach([
                     ['bg-emerald-500/10 text-emerald-600','M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z','Vendor Approved: SwiftKicks Sneakers','Admin approved vendor registration and KYC documents. Store is now live.','2 minutes ago','Vendor Action'],
                     ['bg-indigo-500/10 text-indigo-600','M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4','Product Added: AeroPulse ANC Headphones (SKU: AUD-AP-01)','New product listing created and published to catalog by Super Admin.','15 minutes ago','Product Change'],
-                    ['bg-amber-500/10 text-amber-600','M12 9v2m0 4h.01m-6.938 4h13.856c1.54 0 2.502-1.667 1.732-3L13.732 4c-.77-1.333-2.694-1.333-3.464 0L3.34 16c-.77 1.333.192 3 1.732 3z','Low Stock Alert: Titanium Smart Chrono (3 units remaining)','System auto-generated stock warning for item below threshold.','35 minutes ago','System Alert'],
-                    ['bg-rose-500/10 text-rose-600','M18.364 18.364A9 9 0 005.636 5.636m12.728 12.728A9 9 0 015.636 5.636m12.728 12.728L5.636 5.636','Vendor Suspended: Apex Fast Supplies','Vendor suspended pending KYC re-verification after document discrepancy.','1 hour ago','Security Event'],
-                    ['bg-purple-500/10 text-purple-600','M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z','Admin Login: Super Admin authenticated from 192.168.1.1','Successful admin session initiated via secure HTTPS connection.','2 hours ago','Security Event'],
-                    ['bg-slate-200 text-slate-500','M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z','New Vendor Application: Nordic Minimalist Workspace','Vendor submitted KYC documents and business registration for review.','3 hours ago','Vendor Action'],
                 ] as [$iconBg, $iconPath, $title, $desc, $time, $tag])
                 <div class="p-5 flex gap-4 hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
                     <div class="shrink-0 w-9 h-9 rounded-xl {{ $iconBg }} flex items-center justify-center">
