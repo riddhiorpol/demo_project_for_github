@@ -116,7 +116,6 @@
         <div class="lg:col-span-4 p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs flex flex-col justify-between">
             <div>
                 <h3 class="text-base font-black text-slate-900 dark:text-white">Vendor Distribution</h3>
-                <p class="text-xs text-slate-400 mt-0.5">Active stores categorized by business type</p>
                 <div class="mt-6 space-y-4">
                     @foreach([['Retailers','42%','20 stores','indigo'],['Manufacturers','28%','14 stores','purple'],['Wholesalers','18%','9 stores','amber'],['Artisans & Importers','12%','5 stores','emerald']] as [$name, $pct, $count, $color])
                     <div>
