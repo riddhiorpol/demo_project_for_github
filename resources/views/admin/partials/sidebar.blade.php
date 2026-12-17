@@ -21,7 +21,6 @@
                 <span class="text-lg font-black tracking-tight text-slate-900 dark:text-white font-heading">
                     SHOP<span class="text-indigo-600 dark:text-indigo-400">VERSE</span>
                 </span>
-                <span class="block text-[10px] uppercase font-bold tracking-widest text-slate-400">Admin Control</span>
             </div>
         </a>
 
