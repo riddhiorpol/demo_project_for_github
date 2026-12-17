@@ -38,9 +38,7 @@
             </div>
             <div class="mt-4 flex items-baseline justify-between">
                 <h3 class="text-2xl font-black text-slate-900 dark:text-white">$142,850</h3>
-                <span class="text-xs font-bold text-emerald-600">↑ 18.2%</span>
             </div>
-            <p class="text-[11px] text-slate-400 mt-1">vs. $120,400 last month</p>
         </div>
 
         <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs hover:shadow-md transition">
@@ -52,9 +50,7 @@
             </div>
             <div class="mt-4 flex items-baseline justify-between">
                 <h3 class="text-2xl font-black text-slate-900 dark:text-white">48 Stores</h3>
-                <span class="text-xs font-bold text-emerald-600">↑ 4 new</span>
             </div>
-            <p class="text-[11px] text-slate-400 mt-1">3 pending verification</p>
         </div>
 
         <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs hover:shadow-md transition">
@@ -66,9 +62,7 @@
             </div>
             <div class="mt-4 flex items-baseline justify-between">
                 <h3 class="text-2xl font-black text-slate-900 dark:text-white">1,248</h3>
-                <span class="text-xs font-bold text-slate-500">96.4% in-stock</span>
             </div>
-            <p class="text-[11px] text-slate-400 mt-1">12 low stock warnings</p>
         </div>
 
         <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs hover:shadow-md transition">
@@ -80,9 +74,7 @@
             </div>
             <div class="mt-4 flex items-baseline justify-between">
                 <h3 class="text-2xl font-black text-slate-900 dark:text-white">3,892</h3>
-                <span class="text-xs font-bold text-emerald-600">99.1% rate</span>
             </div>
-            <p class="text-[11px] text-slate-400 mt-1">Avg delivery: 2.3 days</p>
         </div>
     </div>
 
