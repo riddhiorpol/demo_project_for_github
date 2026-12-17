@@ -26,14 +26,10 @@
                         <div>
                             <h2 class="text-xl font-black text-slate-900 dark:text-white">{{ Auth::user()->name ?? 'Super Administrator' }}</h2>
                             <p class="text-sm text-slate-400 mt-0.5">{{ Auth::user()->email ?? 'admin@shopverse.com' }}</p>
-                            <div class="flex items-center gap-2 mt-2">
-                                <span class="px-2.5 py-1 rounded-lg bg-indigo-500/10 text-indigo-600 dark:text-indigo-400 text-xs font-extrabold uppercase tracking-wider">Super Admin</span>
-                                <span class="px-2.5 py-1 rounded-lg bg-emerald-500/10 text-emerald-600 dark:text-emerald-400 text-xs font-bold">● Online</span>
-                            </div>
                         </div>
                         <button class="px-4 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold text-xs uppercase tracking-wider transition flex items-center gap-2">
                             <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M11 5H6a2 2 0 00-2 2v11a2 2 0 002 2h11a2 2 0 002-2v-5m-1.414-9.414a2 2 0 112.828 2.828L11.828 15H9v-2.828l8.586-8.586z"/></svg>
-                            Edit Profile
+                            update Profile
                         </button>
                     </div>
                     <div class="grid grid-cols-3 gap-4 mt-6 pt-6 border-t border-slate-100 dark:border-slate-800">
