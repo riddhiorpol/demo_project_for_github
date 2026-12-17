@@ -66,22 +66,6 @@
             </div>
         </div>
 
-        {{-- Change Password --}}
-        <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-xs p-6 sm:p-8">
-            <h3 class="text-base font-black text-slate-900 dark:text-white mb-6">Change Password</h3>
-            <form class="space-y-4 text-xs">
-                @foreach([['Current Password','Enter your current password'],['New Password','Minimum 12 characters'],['Confirm New Password','Must match new password']] as [$label, $placeholder])
-                <div>
-                    <label class="block font-bold text-slate-700 dark:text-slate-300 mb-1">{{ $label }}</label>
-                    <input type="password" placeholder="{{ $placeholder }}" class="w-full px-3.5 py-2.5 rounded-xl bg-slate-50 dark:bg-slate-800 border border-slate-200 dark:border-slate-700 focus:ring-2 focus:ring-indigo-500 focus:outline-none text-slate-900 dark:text-white">
-                </div>
-                @endforeach
-                <div class="flex justify-end pt-2">
-                    <button type="button" class="px-5 py-2.5 rounded-xl bg-indigo-600 hover:bg-indigo-500 text-white font-bold uppercase tracking-wider text-xs shadow-md transition">Update Password</button>
-                </div>
-            </form>
-        </div>
-
     </div>
 
 </x-admin-layout>
