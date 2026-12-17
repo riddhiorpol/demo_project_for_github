@@ -75,65 +75,7 @@
     </div>
 
     {{-- Charts --}}
-    <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 mt-8">
-        <div class="lg:col-span-8 p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs">
-            <div class="flex items-center justify-between mb-6">
-                <div>
-                    <h3 class="text-base font-black text-slate-900 dark:text-white">Revenue & Sales Performance</h3>
-                </div>
-                <span class="inline-flex items-center gap-1.5 text-xs text-indigo-600 dark:text-indigo-400 font-bold">
-                    <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span> 2026 Sales
-                </span>
-            </div>
-            <div class="relative h-64 w-full">
-                <svg class="w-full h-full overflow-visible" viewBox="0 0 700 240" fill="none">
-                    <defs>
-                        <linearGradient id="chartGradient" x1="0" y1="0" x2="0" y2="1">
-                            <stop offset="0%" stop-color="#6366f1" stop-opacity="0.35"/>
-                            <stop offset="100%" stop-color="#6366f1" stop-opacity="0.0"/>
-                        </linearGradient>
-                    </defs>
-                    <line x1="0" y1="40" x2="700" y2="40" stroke="#94a3b8" stroke-dasharray="4 4" stroke-opacity="0.15"/>
-                    <line x1="0" y1="100" x2="700" y2="100" stroke="#94a3b8" stroke-dasharray="4 4" stroke-opacity="0.15"/>
-                    <line x1="0" y1="160" x2="700" y2="160" stroke="#94a3b8" stroke-dasharray="4 4" stroke-opacity="0.15"/>
-                    <line x1="0" y1="220" x2="700" y2="220" stroke="#94a3b8" stroke-dasharray="4 4" stroke-opacity="0.15"/>
-                    <path d="M 0,180 C 100,160 160,200 240,110 C 320,50 400,120 480,70 C 560,30 620,60 700,20 L 700,240 L 0,240 Z" fill="url(#chartGradient)"/>
-                    <path d="M 0,180 C 100,160 160,200 240,110 C 320,50 400,120 480,70 C 560,30 620,60 700,20" stroke="#6366f1" stroke-width="3" stroke-linecap="round"/>
-                    <circle cx="240" cy="110" r="5" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
-                    <circle cx="480" cy="70" r="5" fill="#6366f1" stroke="#ffffff" stroke-width="2"/>
-                    <circle cx="700" cy="20" r="5" fill="#a855f7" stroke="#ffffff" stroke-width="2"/>
-                </svg>
-            </div>
-            <div class="flex justify-between text-xs font-semibold text-slate-400 mt-4 px-2">
-                <span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span>
-            </div>
-        </div>
-
-        <div class="lg:col-span-4 p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs flex flex-col justify-between">
-            <div>
-                <h3 class="text-base font-black text-slate-900 dark:text-white">Vendor Distribution</h3>
-                <div class="mt-6 space-y-4">
-                    @foreach([['Manufacturers','28%','14 stores','purple'],['Wholesalers','18%','9 stores','amber'],['Artisans & Importers','12%','5 stores','emerald']] as [$name, $pct, $count, $color])
-                    <div>
-                        <div class="flex justify-between text-xs font-bold mb-1.5">
-                            <span class="text-slate-700 dark:text-slate-300">{{ $name }}</span>
-                            <span class="text-{{ $color }}-600 dark:text-{{ $color }}-400">{{ $pct }} ({{ $count }})</span>
-                        </div>
-                        <div class="w-full h-2 rounded-full bg-slate-100 dark:bg-slate-800 overflow-hidden">
-                            <div class="h-full bg-{{ $color }}-{{ $color === 'amber' ? '500' : '600' }} rounded-full" style="width: {{ $pct }}"></div>
-                        </div>
-                    </div>
-                    @endforeach
-                </div>
-            </div>
-            <div class="pt-6 border-t border-slate-100 dark:border-slate-800">
-                <a href="{{ route('admin.vendors') }}" class="block w-full py-2.5 rounded-xl bg-slate-100 dark:bg-slate-800 hover:bg-slate-200 dark:hover:bg-slate-700 text-slate-800 dark:text-slate-200 text-xs font-bold transition text-center">
-                    Manage All Vendors →
-                </a>
-            </div>
-        </div>
-    </div>
-
+   
     {{-- Recent Vendor Activity Table --}}
     <div class="p-6 rounded-3xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs mt-8">
         <div class="flex items-center justify-between mb-6">
