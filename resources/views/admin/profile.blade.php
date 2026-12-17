@@ -10,7 +10,6 @@
                 <span class="text-indigo-600 dark:text-indigo-400">Profile</span>
             </div>
             <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">Admin Profile & Security</h1>
-            <p class="text-xs text-slate-400 mt-0.5">Manage your administrator credentials, preferences, and security settings.</p>
         </div>
 
         {{-- Profile Card --}}
