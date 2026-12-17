@@ -14,7 +14,7 @@
         {{-- Audit Log Timeline --}}
         <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-xs overflow-hidden">
             <div class="p-5 border-b border-slate-100 dark:border-slate-800">
-                <h3 class="text-base font-black text-slate-900 dark:text-white">System Activity Timeline</h3>
+                <h3 class="text-base font-black text-slate-900 dark:text-white">System Activity </h3>
             </div>
             <div class="divide-y divide-slate-100 dark:divide-slate-800">
                 @foreach([
