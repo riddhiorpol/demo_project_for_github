@@ -84,7 +84,6 @@
             <div class="flex items-center justify-between mb-6">
                 <div>
                     <h3 class="text-base font-black text-slate-900 dark:text-white">Revenue & Sales Performance</h3>
-                    <p class="text-xs text-slate-400 mt-0.5">Platform growth trajectory for the last 7 months</p>
                 </div>
                 <span class="inline-flex items-center gap-1.5 text-xs text-indigo-600 dark:text-indigo-400 font-bold">
                     <span class="w-2.5 h-2.5 rounded-full bg-indigo-500"></span> 2026 Sales
