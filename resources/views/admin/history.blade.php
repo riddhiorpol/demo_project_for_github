@@ -23,9 +23,6 @@
                     ['bg-indigo-500/10 text-indigo-600','M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4','Product Added: AeroPulse ANC Headphones (SKU: AUD-AP-01)','New product listing created and published to catalog by Super Admin.','15 minutes ago','Product Change'],
                 ] as [$iconBg, $iconPath, $title, $desc, $time, $tag])
                 <div class="p-5 flex gap-4 hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
-                    <div class="shrink-0 w-9 h-9 rounded-xl {{ $iconBg }} flex items-center justify-center">
-                        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="{{ $iconPath }}"/></svg>
-                    </div>
                     <div class="flex-1 min-w-0">
                         <div class="flex items-start justify-between gap-4">
                             <p class="text-sm font-bold text-slate-900 dark:text-white">{{ $title }}</p>
