@@ -74,7 +74,6 @@
                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4"/>
                     </svg>
                     <span class="sidebar-text flex-1 truncate">Product Module</span>
-                    <span class="sidebar-text px-2 py-0.5 text-[11px] font-bold rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500 dark:text-slate-400">128</span>
                 </a>
 
                 {{-- Vendors --}}
