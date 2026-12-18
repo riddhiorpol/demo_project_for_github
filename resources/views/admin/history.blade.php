@@ -28,7 +28,6 @@
                             <p class="text-sm font-bold text-slate-900 dark:text-white">{{ $title }}</p>
                             <span class="shrink-0 text-[10px] font-bold px-2 py-0.5 rounded-full bg-slate-100 dark:bg-slate-800 text-slate-500">{{ $tag }}</span>
                         </div>
-                        <p class="text-xs text-slate-400 mt-0.5 leading-relaxed">{{ $desc }}</p>
                     </div>
                 </div>
                 @endforeach
