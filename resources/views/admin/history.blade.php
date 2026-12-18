@@ -11,6 +11,20 @@
             </div>
             <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">History & Audit Logs</h1>
         </div>
+
+        {{-- Filter Bar --}}
+        <div class="bg-white dark:bg-slate-900 p-4 rounded-2xl border border-slate-200/90 dark:border-slate-800 shadow-xs flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div class="flex items-center space-x-1 bg-slate-100 dark:bg-slate-800/80 p-1 rounded-xl overflow-x-auto">
+                @foreach(['All Activity','Vendor Actions','Product Changes','Security Events','System Alerts'] as $filter)
+                <button class="px-3.5 py-1.5 rounded-lg text-xs whitespace-nowrap {{ $loop->first ? 'bg-white dark:bg-slate-700 text-indigo-600 dark:text-indigo-400 font-bold shadow-xs' : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 font-medium' }}">{{ $filter }}</button>
+                @endforeach
+            </div>
+            <div class="flex items-center gap-2 text-xs text-slate-400">
+                <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"/></svg>
+                <span>sep 28, 2026</span>
+            </div>
+        </div>
+
         {{-- Audit Log Timeline --}}
         <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-xs overflow-hidden">
             <div class="p-5 border-b border-slate-100 dark:border-slate-800">
