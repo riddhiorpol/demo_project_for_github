@@ -7,7 +7,6 @@
             <div class="flex items-center gap-2 text-xs font-semibold text-slate-400 mb-1">
                 <a href="{{ route('admin.dashboard') }}" class="hover:text-indigo-500">Admin</a>
                 <span>/</span>
-                <span class="text-indigo-600 dark:text-indigo-400">History</span>
             </div>
             <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">History & Audit Logs</h1>
         </div>
