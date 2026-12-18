@@ -14,9 +14,6 @@
 
         {{-- Audit Log Timeline --}}
         <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-xs overflow-hidden">
-            <div class="p-5 border-b border-slate-100 dark:border-slate-800">
-                <h3 class="text-base font-black text-slate-900 dark:text-white">System Activity Timeline & log</h3>
-            </div>
             <div class="divide-y divide-slate-100 dark:divide-slate-800">
                 @foreach([
                     ['bg-emerald-500/10 text-emerald-600','M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z','Vendor Approved: SwiftKicks Sneakers','Admin approved vendor registration and KYC documents. Store is now live.','2 minutes ago','Vendor Action'],
