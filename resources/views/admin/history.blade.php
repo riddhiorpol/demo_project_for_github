@@ -14,8 +14,7 @@
             <div class="divide-y divide-slate-100 dark:divide-slate-800">
                 @foreach([
                     ['bg-emerald-500/10 text-emerald-600','M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z','Vendor Approved: SwiftKicks Sneakers','Admin approved vendor registration and KYC documents. Store is now live.','2 minutes ago','Vendor Action'],
-                    ['bg-indigo-500/10 text-indigo-600','M20 7l-8-4-8 4m16 0l-8 4m8-4v10l-8 4m0-10L4 7m8 4v10M4 7v10l8 4','Product Added: AeroPulse ANC Headphones (SKU: AUD-AP-01)','New product listing created and published to catalog by Super Admin.','15 minutes ago','Product Change'],
-                ] as [$iconBg, $iconPath, $title, $desc, $time, $tag])
+               ] as [$iconBg, $iconPath, $title, $desc, $time, $tag])
                 <div class="p-5 flex gap-4 hover:bg-slate-50/50 dark:hover:bg-slate-800/30 transition">
                     <div class="flex-1 min-w-0">
                         <div class="flex items-start justify-between gap-4">
