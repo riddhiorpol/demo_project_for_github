@@ -6,7 +6,7 @@
         <div>
             <div class="flex items-center gap-2 text-xs font-semibold text-slate-400 mb-1">
             </div>
-            <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">History & Audit Logs</h1>
+            <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">Audit Logs</h1>
         </div>
 
         {{-- Audit Log Timeline --}}
