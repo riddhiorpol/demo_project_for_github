@@ -37,7 +37,6 @@
                 <div class="flex items-center justify-between p-4 rounded-2xl bg-slate-50/70 dark:bg-slate-800/40 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition">
                     <div>
                         <p class="text-sm font-bold text-slate-800 dark:text-slate-200">{{ $title }}</p>
-                        <p class="text-xs text-slate-400 mt-0.5">{{ $desc }}</p>
                     </div>
                     <div class="flex items-center gap-3">
                         <span class="px-2.5 py-1 rounded-lg text-xs font-bold {{ $badgeClass }}">{{ $badge }}</span>
