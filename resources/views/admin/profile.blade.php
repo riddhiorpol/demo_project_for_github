@@ -39,8 +39,7 @@
                     ['Two-Factor Authentication','Adds an extra layer of security to your admin account.','Enabled','bg-emerald-500/10 text-emerald-600 dark:text-emerald-400'],
                     ['Session Timeout','Auto-logout after period of inactivity.','30 minutes','bg-indigo-500/10 text-indigo-600 dark:text-indigo-400'],
                     ['Login Notifications','Email alerts on new admin session logins.','Active','bg-emerald-500/10 text-emerald-600 dark:text-emerald-400'],
-                    ['API Access Tokens','Personal tokens for platform API integrations.','2 Active Tokens','bg-amber-500/10 text-amber-600 dark:text-amber-400'],
-                ] as [$title, $desc, $badge, $badgeClass])
+                    ] as [$title, $desc, $badge, $badgeClass])
                 <div class="flex items-center justify-between p-4 rounded-2xl bg-slate-50/70 dark:bg-slate-800/40 hover:bg-slate-100/70 dark:hover:bg-slate-800/60 transition">
                     <div>
                         <p class="text-sm font-bold text-slate-800 dark:text-slate-200">{{ $title }}</p>
