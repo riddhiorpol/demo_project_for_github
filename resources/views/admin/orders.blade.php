@@ -34,7 +34,6 @@
         <div class="bg-white dark:bg-slate-900 rounded-3xl border border-slate-200/90 dark:border-slate-800 shadow-xs overflow-hidden">
             <div class="p-5 border-b border-slate-100 dark:border-slate-800 flex items-center justify-between">
                 <h3 class="text-base font-black text-slate-900 dark:text-white">Recent Orders</h3>
-                <span class="text-xs text-slate-400">Last 30 days</span>
             </div>
             <div class="overflow-x-auto">
                 <table class="w-full text-left text-xs">
