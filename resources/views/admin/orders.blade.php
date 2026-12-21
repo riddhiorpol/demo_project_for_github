@@ -43,7 +43,6 @@
                             <th class="py-3.5 px-4">Customer</th>
                             <th class="py-3.5 px-4">Product</th>
                             <th class="py-3.5 px-4">Vendor</th>
-                            <th class="py-3.5 px-4">Total</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-100 dark:divide-slate-800 font-medium">
@@ -59,7 +58,6 @@
                             <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white">{{ $customer }}</td>
                             <td class="py-3.5 px-4 text-slate-600 dark:text-slate-300">{{ $product }}</td>
                             <td class="py-3.5 px-4 text-slate-500">{{ $vendor }}</td>
-                            <td class="py-3.5 px-4 font-extrabold text-slate-900 dark:text-white">{{ $total }}</td>
                         </tr>
                         @endforeach
                     </tbody>
