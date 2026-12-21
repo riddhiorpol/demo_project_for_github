@@ -54,8 +54,6 @@
                         <tr class="hover:bg-slate-50/50 dark:hover:bg-slate-800/40 transition">
                             <td class="py-3.5 px-4 font-mono font-bold text-indigo-600 dark:text-indigo-400">{{ $id }}</td>
                             <td class="py-3.5 px-4 font-semibold text-slate-900 dark:text-white">{{ $customer }}</td>
-                            <td class="py-3.5 px-4 text-slate-600 dark:text-slate-300">{{ $product }}</td>
-                            <td class="py-3.5 px-4 text-slate-500">{{ $vendor }}</td>
                         </tr>
                         @endforeach
                     </tbody>
