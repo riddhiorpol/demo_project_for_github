@@ -10,7 +10,6 @@
                 <span class="text-indigo-600 dark:text-indigo-400">Orders</span>
             </div>
             <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">Orders </h1>
-            <p class="text-xs text-slate-400 mt-0.5">Monitor fulfillment pipelines, payment statuses, and delivery tracking.</p>
         </div>
 
         {{-- Summary Cards --}}
