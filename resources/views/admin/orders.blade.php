@@ -41,8 +41,6 @@
                         <tr class="bg-slate-50/70 dark:bg-slate-800/40 border-b border-slate-100 dark:border-slate-800 text-slate-400 uppercase tracking-wider font-bold">
                             <th class="py-3.5 px-4">Order ID</th>
                             <th class="py-3.5 px-4">Customer</th>
-                            <th class="py-3.5 px-4">Product</th>
-                            <th class="py-3.5 px-4">Vendor</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-100 dark:divide-slate-800 font-medium">
