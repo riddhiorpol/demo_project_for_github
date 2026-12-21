@@ -44,8 +44,6 @@
                             <th class="py-3.5 px-4">Product</th>
                             <th class="py-3.5 px-4">Vendor</th>
                             <th class="py-3.5 px-4">Total</th>
-                            <th class="py-3.5 px-4">Status</th>
-                            <th class="py-3.5 px-4">Date</th>
                         </tr>
                     </thead>
                     <tbody class="divide-y divide-slate-100 dark:divide-slate-800 font-medium">
@@ -62,8 +60,6 @@
                             <td class="py-3.5 px-4 text-slate-600 dark:text-slate-300">{{ $product }}</td>
                             <td class="py-3.5 px-4 text-slate-500">{{ $vendor }}</td>
                             <td class="py-3.5 px-4 font-extrabold text-slate-900 dark:text-white">{{ $total }}</td>
-                            <td class="py-3.5 px-4"><span class="px-2 py-0.5 rounded-full text-[10px] font-black uppercase tracking-wider border {{ $badgeClass }}">{{ $status }}</span></td>
-                            <td class="py-3.5 px-4 text-slate-400">{{ $date }}</td>
                         </tr>
                         @endforeach
                     </tbody>
