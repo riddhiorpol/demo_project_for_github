@@ -9,7 +9,7 @@
                 <span>/</span>
                 <span class="text-indigo-600 dark:text-indigo-400">Orders</span>
             </div>
-            <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">Orders & Transactions for view order</h1>
+            <h1 class="text-2xl font-black font-heading text-slate-900 dark:text-white">Orders </h1>
             <p class="text-xs text-slate-400 mt-0.5">Monitor fulfillment pipelines, payment statuses, and delivery tracking.</p>
         </div>
 
@@ -18,9 +18,7 @@
             @foreach([
                 ['Total Orders','3,892','↑ 12.4% this month','bg-indigo-500/10 text-indigo-600 dark:text-indigo-400','M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z'],
                 ['Processing','124','Awaiting fulfillment','bg-amber-500/10 text-amber-600 dark:text-amber-400','M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z'],
-                ['Completed','3,701','99.1% success rate','bg-emerald-500/10 text-emerald-600 dark:text-emerald-400','M5 13l4 4L19 7'],
-                ['Cancelled','67','1.7% cancellation rate','bg-rose-500/10 text-rose-600 dark:text-rose-400','M6 18L18 6M6 6l12 12'],
-            ] as [$label, $val, $sub, $iconClass, $path])
+                 ] as [$label, $val, $sub, $iconClass, $path])
             <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200/90 dark:border-slate-800 shadow-xs hover:shadow-md transition">
                 <div class="flex items-center justify-between">
                     <span class="text-xs font-bold uppercase tracking-wider text-slate-400">{{ $label }}</span>
@@ -29,7 +27,6 @@
                     </span>
                 </div>
                 <h3 class="text-2xl font-black text-slate-900 dark:text-white mt-4">{{ $val }}</h3>
-                <p class="text-[11px] text-slate-400 mt-1">{{ $sub }}</p>
             </div>
             @endforeach
         </div>
